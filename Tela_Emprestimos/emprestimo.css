@@ -1,0 +1,29 @@
+/* Ajustes de Layout para a Tela de Empréstimos */
+
+/* Linha divisória vertical para telas grandes */
+@media (min-width: 992px) {
+    .border-end-lg {
+        border-right: 1px solid #dee2e6 !important;
+    }
+}
+
+/* Tamanho do texto para a barra de status inferior */
+.fs-7 {
+    font-size: 0.85rem;
+}
+
+/* Estilização refinada para as abas */
+.nav-tabs .nav-link {
+    border-radius: 8px 8px 0 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-tabs .nav-link.active {
+    border-top: 3px solid #0d6efd;
+}
+
+/* Campos somente leitura com aparência mais limpa */
+.form-control[readonly] {
+    background-color: #f8f9fa;
+    opacity: 1;
+}
